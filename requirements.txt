@@ -1,0 +1,12 @@
+
+streamlit
+langgraph
+langchain-groq
+ddgs
+python-dotenv
+pytest
+httpx
+fastapi
+uvicorn
+langchain-openrouter
+httpx
